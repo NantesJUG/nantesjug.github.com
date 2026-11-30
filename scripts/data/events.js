@@ -24,6 +24,55 @@
 // },
 var njEvents = [
     {
+        id: '2026_12_10',
+        title: `🍸 Soirée de fin d'année 🍸 L'IA Gen dans mon navigateur // Wrap, Reshape, or Redesign : adapter vos APIs à un monde d'agents 🧀 🍷`,
+        date: new Date(2026, 11, 10), //month begin at 0
+        time: '19h00',
+        register: "",
+        place: "adresse_gare_sud",
+        subjects: [
+            {
+                title: 'Verre d\'accueil 🍸',
+                time: '19h00',
+                length: '30 min',
+                type: 'hello',
+                abstract: "<p>La fin de l'année approche, nous vous invitons donc à débuter cette dernière soirée de façon conviviale avec un verre de bienvenue.</p>",
+            },
+            {
+                title: `L'IA Gen directement dans mon navigateur, c'est possible ? (spoiler, oui 😉)`,
+                time: '19h30',
+                length: '20 min',
+                type: 'quickie',
+                abstract: `
+                    <p>Accéder au dernier LLM à la mode booste indéniablement nos performances. Mais a-t-on vraiment besoin d'une puissance de calcul colossale pour corriger un post LinkedIn ou générer l'alternative textuelle d'une image ? Entre les coûts d'infrastructure, la dépendance à une connexion internet et les enjeux de confidentialité, le "tout cloud" pose question.</p>
+                    <p>Et si la solution se trouvait déjà dans l'outil que vous utilisez pour lire ces lignes ?</p>
+                    <p>Depuis les années 90, le navigateur n'a cessé d'évoluer. Aujourd'hui, il franchit une nouvelle étape en intégrant nativement des briques d'IA prêtes à l'emploi. Ce talk vous propose un tour d'horizon pratique des capacités d'IA embarquées dans nos navigateurs actuels. Au programme : de l'usage concret, de l'accessibilité et, bien sûr, l'incontournable "effet démo" (risques de plantage inclus 😅).</p>
+                `,
+                speakers: ['jean-francois-garreau']
+            },
+            {
+                title: `Wrap, Reshape, or Redesign : adapter vos APIs existantes à un monde d'agents`,
+                time: '20h00',
+                length: '45 min',
+                type: 'talk',
+                abstract: `
+                    <p>Pendant vingt ans, nous avons conçu des APIs pour des développeurs humains. Et ça marchait, parce que les humains compensent : ils lisent la doc, déduisent les conventions, repèrent les opérations dangereuses et comblent ce que l'interface n'a jamais rendu explicite.</p>
+                    <p>Aujourd'hui, ces mêmes APIs ont un deuxième consommateur : des agents basés sur des LLMs, des copilotes et des workflows pilotés par des agents. Ce nouveau consommateur ne compense pas de manière fiable. Il interprète les descriptions au pied de la lettre, choisit la mauvaise action avec assurance et ne peut pas deviner les limites opérationnelles que votre API n'a jamais déclarées.</p>
+                    <p>La réponse naïve consiste à exposer les APIs existantes avec quelques descriptions d'outils et à considérer le travail comme fait. En pratique, certaines capacités peuvent être exposées telles quelles, d'autres doivent être remodelées en outils plus étroits, orientés intention, et d'autres encore révèlent des défauts de conception plus profonds qui nécessitent une vraie refonte.</p>
+                    <p>Dans ce talk, je partagerai un framework pratique pour adapter des APIs et des capacités de plateforme existantes à la consommation par des agents, à partir d'exemples concrets issus d'une plateforme en production. Nous verrons des cas avant/après, nous discuterons des compromis de chaque stratégie, et nous verrons pourquoi concevoir pour les agents améliore souvent la plateforme pour les humains aussi.</p>
+                `,
+                speakers: ['horacio_gonzalez']
+            },
+            {
+                title: 'Apéro dînatoire 🧀 🍷',
+                time: '21h00',
+                length: '3h',
+                type: 'cocktail',
+                abstract: "<p>Et pour clôturer l'année en beauté, restez discuter avec nous autour d'un verre et d'un apéro dînatoire 😋</p>",
+            },
+        ]
+    },
+    {
         id: '2026_11_18',
         title: `Auditer une application // Server-Sent Events`,
         date: new Date(2026, 10, 18), //month begin at 0
