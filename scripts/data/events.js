@@ -32,15 +32,15 @@ var njEvents = [
         place: "adresse_gare_sud",
         subjects: [
             {
-                title: 'Verre d\'accueil 🍸',
+                title: 'Accueil',
                 time: '19h00',
-                length: '30 min',
+                length: '15 min',
                 type: 'hello',
-                abstract: "<p>La fin de l'année approche, nous vous invitons donc à débuter cette dernière soirée de façon conviviale avec un verre de bienvenue.</p>",
+                abstract: "<p></p>",
             },
             {
                 title: `L'IA Gen directement dans mon navigateur, c'est possible ? (spoiler, oui 😉)`,
-                time: '19h30',
+                time: '19h15',
                 length: '45 min',
                 type: 'talk',
                 abstract: `
@@ -65,7 +65,7 @@ var njEvents = [
             },
             {
                 title: 'Apéro dînatoire 🧀 🍷',
-                time: '21h00',
+                time: '21h15',
                 length: '3h',
                 type: 'cocktail',
                 abstract: "<p>Et pour clôturer l'année en beauté, restez discuter avec nous autour d'un verre et d'un apéro dînatoire 😋</p>",
