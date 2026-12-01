@@ -28,7 +28,7 @@ var njEvents = [
         title: `🍸 Soirée de fin d'année 🍸 L'IA Gen dans mon navigateur // Wrap, Reshape, or Redesign : adapter vos APIs à un monde d'agents 🧀 🍷`,
         date: new Date(2026, 11, 10), //month begin at 0
         time: '19h00',
-        register: "",
+        register: "https://www.meetup.com/nantes-java-user-group/events/317655141",
         place: "adresse_gare_sud",
         subjects: [
             {
