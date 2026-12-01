@@ -52,7 +52,7 @@ var njEvents = [
             },
             {
                 title: `Wrap, Reshape, or Redesign : adapter vos APIs existantes à un monde d'agents`,
-                time: '20h30',
+                time: '20h15',
                 length: '45 min',
                 type: 'talk',
                 abstract: `
@@ -65,7 +65,7 @@ var njEvents = [
             },
             {
                 title: 'Apéro dînatoire 🧀 🍷',
-                time: '21h30',
+                time: '21h00',
                 length: '3h',
                 type: 'cocktail',
                 abstract: "<p>Et pour clôturer l'année en beauté, restez discuter avec nous autour d'un verre et d'un apéro dînatoire 😋</p>",
