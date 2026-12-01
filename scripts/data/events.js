@@ -41,8 +41,8 @@ var njEvents = [
             {
                 title: `L'IA Gen directement dans mon navigateur, c'est possible ? (spoiler, oui 😉)`,
                 time: '19h30',
-                length: '20 min',
-                type: 'quickie',
+                length: '45 min',
+                type: 'talk',
                 abstract: `
                     <p>Accéder au dernier LLM à la mode booste indéniablement nos performances. Mais a-t-on vraiment besoin d'une puissance de calcul colossale pour corriger un post LinkedIn ou générer l'alternative textuelle d'une image ? Entre les coûts d'infrastructure, la dépendance à une connexion internet et les enjeux de confidentialité, le "tout cloud" pose question.</p>
                     <p>Et si la solution se trouvait déjà dans l'outil que vous utilisez pour lire ces lignes ?</p>
@@ -52,7 +52,7 @@ var njEvents = [
             },
             {
                 title: `Wrap, Reshape, or Redesign : adapter vos APIs existantes à un monde d'agents`,
-                time: '20h00',
+                time: '20h30',
                 length: '45 min',
                 type: 'talk',
                 abstract: `
@@ -65,7 +65,7 @@ var njEvents = [
             },
             {
                 title: 'Apéro dînatoire 🧀 🍷',
-                time: '21h00',
+                time: '21h30',
                 length: '3h',
                 type: 'cocktail',
                 abstract: "<p>Et pour clôturer l'année en beauté, restez discuter avec nous autour d'un verre et d'un apéro dînatoire 😋</p>",
